@@ -1,0 +1,33 @@
+Privacy Policy for Red Dot Zero
+Last updated: January 03, 2026
+This Privacy Policy describes how OsiVibe Code ("we," "us," or "our") handles information in the Red Dot Zero mobile application (the "App").
+Information We Collect
+Red Dot Zero is designed to function entirely on your device. We do not collect, transmit, or store any personally identifiable information from our users.
+The only data the App handles is the information you provide for ballistic calculations. This includes:
+•
+Firearm type, caliber, and bullet grain
+•
+Barrel length and sight height
+•
+Target and zeroing distances
+•
+Your preferred unit of measurement (inches/centimeters)
+•
+Your preferred zoom level for the target view
+How We Use Your Information
+The information you enter is used exclusively for the following purposes:
+1.
+Core App Functionality: To perform the ballistic calculations and display the results within the App as intended.
+2.
+Convenience: To save your settings locally on your device using Android's SharedPreferences. This allows the App to remember your settings for your next session, so you don't have to re-enter them every time you open the App.
+This data is stored in a private directory on your personal device. We do not have access to this data. You can clear this data at any time by clearing the App's data through your device's system settings.
+Third-Party Services
+Red Dot Zero does not integrate with any third-party services for advertising, analytics, or data collection. The App does not require an internet connection to function and does not transmit any data to us or any third party.
+Children's Privacy
+Our App is not intended for use by children under the age of 13. We do not knowingly collect any information from children under 13. If you are a parent or guardian and you believe that your child has provided us with any information, please contact us so that we can take the necessary actions.
+Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
+Contact Us
+If you have any questions about this Privacy Policy, you can contact us at:
+•
+Email: osi.vibe.code@gmail.com
